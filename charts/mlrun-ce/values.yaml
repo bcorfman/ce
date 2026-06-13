@@ -327,7 +327,7 @@ pipelines:
       tag: 1.8.3
     mysql:
       repository: mysql
-      tag: 5.7
+      tag: 8.0
     cacheImage:
       repository: gcr.io/google-containers/busybox
       tag: latest
